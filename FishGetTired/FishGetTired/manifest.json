@@ -1,0 +1,10 @@
+{
+  "Name": "FishGetTired",
+  "Author": "Kaito Kid",
+  "Version": "1.0.0",
+  "Description": "Mod that makes fish get tired when fishing is taking too long",
+  "UniqueID": "KaitoKid.ArchipelagoStandaloneMods.FishGetTired",
+  "EntryDll": "FishGetTired.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [ "GitHub:agilbert1412/ArchipelagoStandaloneMods" ]
+}
